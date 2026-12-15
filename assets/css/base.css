@@ -403,3 +403,82 @@
   .parallax { transform: none; }
   .magnetic { transform: none; }
 }
+
+
+
+/* Heading */
+.section-head #portfolio-title{
+	transform: translatex(-7px) translatey(34px);
+}
+
+/* Paragraph */
+.is-visible .section-intro{
+	transform: translatex(0px) translatey(34px);
+}
+
+/* Heading */
+.section-head #completed-title{
+	transform: translatex(0px) translatey(34px);
+}
+
+/* Paragraph */
+#completed .is-visible .section-intro{
+	transform: translatex(0px) translatey(46px);
+}
+
+/* Heading */
+.section-head #upcoming-title{
+	transform: translatex(1px) translatey(34px);
+}
+
+/* Paragraph */
+#upcoming .is-visible .section-intro{
+	transform: translatex(0px) translatey(49px);
+}
+
+/* Section */
+#main #completed{
+	background-color: #f4f4f4;
+}
+
+/* Heading */
+#completed-rail .card-body h3{
+	font-size: 27px;
+}
+
+/* Heading */
+.section-head #categories-title{
+	padding-top: 37px;
+}
+
+/* Paragraph */
+#development-types .is-visible .section-intro{
+	transform: translatex(8px) translatey(50px);
+}
+
+/* Heading */
+.section-head #disciplines-title{
+	transform: translatex(0px) translatey(26px);
+}
+
+/* Paragraph */
+#development-disciplines .is-visible .section-intro{
+	transform: translatex(0px) translatey(37px);
+}
+
+/* Heading */
+.section-head #development-map-title{
+	transform: translatex(0px) translatey(34px);
+}
+
+/* Paragraph */
+#development-map .section-intro{
+	transform: translatex(0px) translatey(46px);
+}
+
+/* Label */
+.field label{
+	padding-top: 0px;
+	padding-bottom: 1px;
+	padding-left: 18px;
+}
